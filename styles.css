@@ -1,4 +1,4 @@
-@font-face { font-family: 'Anton'; src: url('fonts/anton.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Anton'; src: url('anton.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
 :root {
   --bg: #E9ECF2; --surface: #FFFFFF; --field: #F2F4F8;
   --ink: #161A26; --ink-2: #444D63; --ink-3: #6F7890; --line: #E1E5EE;

@@ -2,8 +2,8 @@
    Bump VERSION whenever you change any app file so phones pick up the update. */
 const VERSION = 'v5';
 const CACHE = 'daily-tracker-' + VERSION;
-const SHELL = ['./', 'index.html', 'styles.css', 'js/content.js', 'js/core.js', 'js/charts.js', 'js/app.js', 'fonts/anton.woff2',
-  'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
+const SHELL = ['./', 'index.html', 'styles.css', 'content.js', 'core.js', 'charts.js', 'app.js', 'anton.woff2',
+  'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
